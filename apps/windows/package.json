@@ -31,18 +31,25 @@
   },
   "description": "Bot Work desktop app for Windows — Electron wrapper around a configurable home URL (default https://botswork.me/, override with BOTWORK_HOME_URL)",
   "devDependencies": {
-    "electron": "^38.0.0",
-    "electron-builder": "^26.0.0",
-    "electron-packager": "^17.1.2"
+    "electron": "45.8.3",
+    "electron-builder": "^26.0.0"
   },
   "license": "MIT",
   "main": "main.js",
   "name": "bot-work",
+  "overrides": {
+    "tar": "^8.2.3",
+    "minimatch@>=7.0.0 <11.0.31": "^11.0.31",
+    "semver@7": "7.8.6",
+    "@electron/universal": {
+      "minimatch": "^11.0.31"
+    }
+  },
   "productName": "Bot Work",
   "scripts": {
     "dist": "electron-builder --win zip --x64",
     "dist:portable": "electron-builder --win portable --x64",
-    "pack": "electron-packager . \"Bot Work\" --platform=win32 --arch=x64 --out=dist --overwrite --app-version=1.1.0 --executable-name=BotWork --asar",
+    "pack": "electron-builder --win zip --x64 --publish never",
     "start": "electron .",
     "zip": "node scripts/zip.js"
   },
