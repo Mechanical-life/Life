@@ -2,7 +2,7 @@
 
 ## Start from a benchmark, not from a blank list
 
-- Read this skill before any interface work on Life-Agent or a new page or app, and name the benchmark you are matching before you write layout code.
+- Read this skill before any interface work on Life or a new page or app, and name the benchmark you are matching before you write layout code.
 
 - Match the surface to its benchmark family. Use Chrome and Safari for browser chrome, start pages, tabs, and address bars. Use the current Muse, ChatGPT, Claude, and Grok apps for chat, drawers, composers, and settings. Use Material 3 for Android structure and the Apple Human Interface Guidelines for safe areas, hierarchy, and restraint. Use current game launchers and fighting games for game menus, cards, and heads-up displays.
 

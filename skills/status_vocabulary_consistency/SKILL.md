@@ -1,6 +1,6 @@
 # Status vocabulary and badge consistency
 
-Use when adding or reviewing Life-Agent state words, pills, badges, dots, and status rows. Skip for general copy voice (`product_copy_voice`) and provider routing behaviour (`byok_provider_routing`).
+Use when adding or reviewing Life state words, pills, badges, dots, and status rows. Skip for general copy voice (`product_copy_voice`) and provider routing behaviour (`byok_provider_routing`).
 
 ## One state, one word, everywhere
 

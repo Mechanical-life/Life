@@ -1,6 +1,6 @@
 # Brand identity consistency across product surfaces
 
-Use when a new Life-Agent surface, rename, app icon, avatar default or touchpoint (splash, drawer, store, Telegram, web, download page) must read as one product family. Skip for own-API provider identity following the route (`byok_provider_routing`) and for drawing UI glyphs (`icon_system_craft`).
+Use when a new Life surface, rename, app icon, avatar default or touchpoint (splash, drawer, store, Telegram, web, download page) must read as one product family. Skip for own-API provider identity following the route (`byok_provider_routing`) and for drawing UI glyphs (`icon_system_craft`).
 
 ## One family, recognisable without the logo
 

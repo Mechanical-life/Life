@@ -1,6 +1,6 @@
 # Visible change and update affordance
 
-Use when a Life-Agent batch has deployed and the user cannot see it, or when planning a batch whose changes live in secondary entries. Skip for cache/version plumbing (`frontend_performance_old_webview`) and marketing release notes.
+Use when a Life batch has deployed and the user cannot see it, or when planning a batch whose changes live in secondary entries. Skip for cache/version plumbing (`frontend_performance_old_webview`) and marketing release notes.
 
 ## A deploy the user cannot see did not land
 

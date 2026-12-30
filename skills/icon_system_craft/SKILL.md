@@ -1,6 +1,6 @@
 # Icon system craft and metaphor audit
 
-Use when adding, replacing or auditing icons, icon tiles and affordance glyphs on Life-Agent surfaces. Skip for logo/app-icon identity (`brand_identity_consistency`), token values (`design_tokens_typography`), and accessibility naming mechanics (`accessibility_audit`).
+Use when adding, replacing or auditing icons, icon tiles and affordance glyphs on Life surfaces. Skip for logo/app-icon identity (`brand_identity_consistency`), token values (`design_tokens_typography`), and accessibility naming mechanics (`accessibility_audit`).
 
 ## Metaphor before drawing
 

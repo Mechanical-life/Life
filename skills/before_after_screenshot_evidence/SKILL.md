@@ -1,6 +1,6 @@
 # Before-after screenshot evidence
 
-Use when presenting Life-Agent UI changes for approval or proving a sweep round. Skip for pixel-diff automation (`visual_regression_viewport`) and basic-flow QA walks (`release_qa_screenshot`).
+Use when presenting Life UI changes for approval or proving a sweep round. Skip for pixel-diff automation (`visual_regression_viewport`) and basic-flow QA walks (`release_qa_screenshot`).
 
 ## Pairs must be the same moment
 

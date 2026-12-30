@@ -1,6 +1,6 @@
 # Map app and web information architecture without losing features
 
-Use when upgrading all pages, splitting Life app from Life-Agent web, moving or hiding entries, adding navigation, drawers, tabs, deep links, or auditing orphan and dead pages. Skip for styling one known screen (use `modern_ui_design`) and for assistant task routing (use `assistant_org_routing`).
+Use when upgrading all pages, splitting Life app from Life web, moving or hiding entries, adding navigation, drawers, tabs, deep links, or auditing orphan and dead pages. Skip for styling one known screen (use `modern_ui_design`) and for assistant task routing (use `assistant_org_routing`).
 
 ## Inventory before moving anything
 

@@ -1,6 +1,6 @@
 # Content realism and data honesty in sketches
 
-Use when making or reviewing Life-Agent sketches, mockups, demos, and any usage, quota, count or status surface. Skip for loading/error state logic (`data_list_state_resilience`) and for visual styling (`modern_ui_design`).
+Use when making or reviewing Life sketches, mockups, demos, and any usage, quota, count or status surface. Skip for loading/error state logic (`data_list_state_resilience`) and for visual styling (`modern_ui_design`).
 
 ## Invented precision is a defect, not filler
 

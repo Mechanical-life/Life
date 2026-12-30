@@ -1,6 +1,6 @@
 # Code of Conduct
 
-We want Life-Agent to be a place where people can build in public
+We want Life to be a place where people can build in public
 without being harassed, talked down to, or exposed.
 
 ## Expected behaviour

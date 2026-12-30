@@ -1,6 +1,6 @@
 # NOTICE — open-source boundary
 
-Life-Agent is open source. This file draws the one line that remains:
+Life is open source. This file draws the one line that remains:
 code is open; data and secrets are not.
 
 ## Open source (MIT, see LICENSE)

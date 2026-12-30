@@ -1,7 +1,7 @@
 # Release policy (open-core)
 
 A GitHub Release does not require the whole product to be open source.
-Life-Agent uses releases under an open-core model:
+Life uses releases under an open-core model:
 
 - **Source in this repository** is MIT-licensed open source.
 - **Binary artifacts** attached to a release (APK, desktop installer,

@@ -1,6 +1,6 @@
 # Copy density budget and brevity metrics
 
-Use when a Life-Agent screen feels wordy, or a batch claims copy slimming and needs numbers. Skip for voice and wording choice (`product_copy_voice`) and translation coverage (`i18n_multilingual`).
+Use when a Life screen feels wordy, or a batch claims copy slimming and needs numbers. Skip for voice and wording choice (`product_copy_voice`) and translation coverage (`i18n_multilingual`).
 
 ## Count before judging
 

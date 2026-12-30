@@ -2,7 +2,7 @@
 
 <img src="docs/assets/logo.svg" alt="Life logo" width="128" height="128">
 
-# Life-Agent
+# Life
 
 **Life is a bring-your-own-key (BYOK) AI assistant — your key, your model,
 with tools, memory, and skills, on Android, Windows, Web, and Telegram.**
@@ -11,13 +11,13 @@ with tools, memory, and skills, on Android, Windows, Web, and Telegram.**
 [![Platform](https://img.shields.io/badge/platform-Android%20%7C%20Web%20%7C%20Windows-informational.svg)](#product-family)
 [![i18n](https://img.shields.io/badge/i18n-15%20languages-success.svg)](docs/i18n.md)
 [![Status](https://img.shields.io/badge/status-open--source-green.svg)](NOTICE.md)
-[![Releases](https://img.shields.io/badge/releases-GitHub-black.svg)](https://github.com/Mechanical-life/Life-Agent/releases)
+[![Releases](https://img.shields.io/badge/releases-GitHub-black.svg)](https://github.com/Mechanical-life/Life/releases)
 [![X](https://img.shields.io/badge/X-%40botsworkai-black.svg)](https://x.com/botsworkai)
 
 
 </div>
 
-> **Status:** Life-Agent is the open-source home of Life. This tree
+> **Status:** This repository is the open-source home of Life. This tree
 > contains the client application source (Life for Android and
 > Windows; Life Explore and Cloud Space are archived, see below), the server framework source under
 > [`server/`](server/), the web/site source under [`sites/`](sites/),
@@ -136,8 +136,8 @@ key; third-party engines are fetched from upstream, never vendored).
 The skills and tools run as-is:
 
 ```bash
-git clone https://github.com/Mechanical-life/Life-Agent.git
-cd Life-Agent
+git clone https://github.com/Mechanical-life/Life.git
+cd Life
 
 # read the skills index
 cat docs/skills.md
@@ -154,7 +154,7 @@ removed; public product endpoints remain as configurable defaults.
 ## What is in this repository
 
 ```
-life-agent/
+Life/
 |-- apps/        Client source: life-android, windows (life-explore, cloud-space archived)
 |-- server/      Server framework source (assistant service, tools, memory)
 |-- sites/       Web/site source (frontend, auth, store, Telegram bridge)

@@ -2,7 +2,7 @@
 
 ## Cover every language
 
-- Add new user visible copy to all existing Life-Agent languages in the same change and report missing keys as zero.
+- Add new user visible copy to all existing Life languages in the same change and report missing keys as zero.
 - Never optimise for Chinese only and never leave other language shop or panel copy with old wording.
 - Keep product names, commands, and error codes stable across languages.
 

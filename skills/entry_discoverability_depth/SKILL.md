@@ -1,6 +1,6 @@
 # Entry discoverability and depth audit
 
-Use when a Life-Agent feature exists but users do not find it: entries buried in the drawer, the + panel, stacked sheets, or settings groups. Skip for full route inventory (`app_web_information_architecture`) and toggle semantics (`feature_optionality_settings`).
+Use when a Life feature exists but users do not find it: entries buried in the drawer, the + panel, stacked sheets, or settings groups. Skip for full route inventory (`app_web_information_architecture`) and toggle semantics (`feature_optionality_settings`).
 
 ## Count taps from the chat first screen
 

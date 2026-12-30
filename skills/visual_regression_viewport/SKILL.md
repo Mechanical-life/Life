@@ -1,4 +1,4 @@
-# Visual regression and viewport sweep for Life-Agent
+# Visual regression and viewport sweep for Life
 
 Use with `release_qa_screenshot` (mandatory logged-in preflight gate) and
 `modern_ui_design` (rubric). This skill adds determinism, width sweeps and
@@ -7,7 +7,7 @@ diff triage so "looks fine in one screenshot" stops shipping regressions.
 ## Determinism before baselines
 
 A diff is meaningless until two captures of the same state match. Before any
-baseline: fixed viewport + deviceScaleFactor (Life-Agent phone evidence is
+baseline: fixed viewport + deviceScaleFactor (Life phone evidence is
 360 CSS px at scale 2 = 720px image; a 360px-wide capture is not that
 evidence), frozen clock and seeded data, animations/transitions disabled or
 settled, caret hidden, fonts loaded (`document.fonts.ready` equivalent),

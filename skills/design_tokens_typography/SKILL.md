@@ -1,6 +1,6 @@
-# Design tokens and typography audit for Life-Agent
+# Design tokens and typography audit for Life
 
-Use with `modern_ui_design`, which owns the Life-Agent token values
+Use with `modern_ui_design`, which owns the Life token values
 (`--bw-sp-*`, `--bw-r-*`, `--bw-t-*`, heights, top/bottom reserves). This
 skill audits whether a surface actually uses that system, and how its text
 renders across 15 languages, both themes, and an old WebView.
@@ -44,7 +44,7 @@ renders across 15 languages, both themes, and an old WebView.
 ## Type scale and rendering
 
 - Short semantic scale, each role pairing size + line-height + weight as one
-  decision (Life-Agent: title 24/700, section 13/700, card title 16/650, body
+  decision (Life: title 24/700, section 13/700, card title 16/650, body
   15, sub 13, caption 12). Nothing essential below 12 CSS px; 10-11px text in
   a mockup or panel is a finding, not a style.
 - Line-height unitless: display ~1.1, headings 1.2-1.3, body 1.5-1.6; text
@@ -72,7 +72,7 @@ renders across 15 languages, both themes, and an old WebView.
   values (names, ids, URLs) so digits do not reorder.
 - Punctuation in rendered copy: ellipsis character, curly quotes where the
   language uses them, non-breaking space between number and unit. Code,
-  ids and copyable strings keep straight ASCII. Life-Agent wording rules still
+  ids and copyable strings keep straight ASCII. Life wording rules still
   win over typographic preference (non-free-network wording, no banned copy).
 
 ## Audit method
@@ -106,7 +106,7 @@ Done is not done. Every job runs build -> check -> fix -> recheck, repeating unt
 ## Token-conservation machine guard (added 2026-12-14, round4 evidence)
 
 Inventory by eye does not stop drift: game app.js measured 467 hex
-literals / 129 unique / 0 var(), Life-Agent web 179 hex — both grew while
+literals / 129 unique / 0 var(), Life web 179 hex — both grew while
 token skills existed. Add a counted ratchet to the preflight gate:
 
 - Count per shipped file: raw hex, unique hex, var() refs, distinct

@@ -1,6 +1,6 @@
 # Product copy voice and Chinese microcopy
 
-Use when writing or reviewing Life-Agent UI text: labels, buttons, subtitles, hints, toasts, dialogs, empty and error lines, Chinese first. Skip for language coverage and key plumbing (`i18n_multilingual`), marketing/social copy, and layout volume budgets (`modern_ui_design` copy-density).
+Use when writing or reviewing Life UI text: labels, buttons, subtitles, hints, toasts, dialogs, empty and error lines, Chinese first. Skip for language coverage and key plumbing (`i18n_multilingual`), marketing/social copy, and layout volume budgets (`modern_ui_design` copy-density).
 
 ## Every string serves the user, not the designer
 

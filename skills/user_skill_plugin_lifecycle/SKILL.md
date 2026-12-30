@@ -1,6 +1,6 @@
 # Let users install skills and plugins without trusting them blindly
 
-Use when building user-installable skills, plugins, or extensions inside Life-Agent: discovery, install, update, disable, uninstall, per-assistant enablement, and permission disclosure. Skip for authoring Muse's own skills (use `skill_authoring_vetting`) and for vetting one named third-party skill (use `security_audit`).
+Use when building user-installable skills, plugins, or extensions inside Life: discovery, install, update, disable, uninstall, per-assistant enablement, and permission disclosure. Skip for authoring Muse's own skills (use `skill_authoring_vetting`) and for vetting one named third-party skill (use `security_audit`).
 
 ## Install is a trust decision, presented as one
 

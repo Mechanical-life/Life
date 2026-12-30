@@ -1,6 +1,6 @@
 # De-AI visual critique for human-feeling sketches
 
-Use when reviewing Life-Agent sketches or screenshots that feel AI-generated, templated, or 不要AI感, and in multi-round design sweeps. Skip for token values and build standards (`modern_ui_design`), pixel-diff regression (`visual_regression_viewport`), and copy wording alone (`product_copy_voice`).
+Use when reviewing Life sketches or screenshots that feel AI-generated, templated, or 不要AI感, and in multi-round design sweeps. Skip for token values and build standards (`modern_ui_design`), pixel-diff regression (`visual_regression_viewport`), and copy wording alone (`product_copy_voice`).
 
 ## Name the tell before fixing it
 

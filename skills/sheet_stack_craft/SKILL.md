@@ -1,6 +1,6 @@
 # Bottom sheet and modal stack craft
 
-Use when adding or reviewing Life-Agent bottom sheets and modals: drawer, assistant list/detail, tool centre, settings, pickers. Skip for chat state (`chat_conversation_state_ux`) and token values (`design_tokens_typography`).
+Use when adding or reviewing Life bottom sheets and modals: drawer, assistant list/detail, tool centre, settings, pickers. Skip for chat state (`chat_conversation_state_ux`) and token values (`design_tokens_typography`).
 
 ## A sheet is a place, not a page in a costume
 

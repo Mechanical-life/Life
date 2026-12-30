@@ -1,4 +1,4 @@
-# Interaction and motion polish for Life-Agent
+# Interaction and motion polish for Life
 
 Use with `modern_ui_design` (tokens, colour budget, Muse top geometry).
 This skill decides whether something moves, how far, how fast, and what the
@@ -30,7 +30,7 @@ valid fix.
   sliding back to its edge).
 - Enter scale shrinks as the element grows: small popup from 0.96-0.97,
   modal/panel from 0.98-0.99. Nothing enters from scale(0).
-- Press feedback: Life-Agent pressed scale is .98 (icon buttons .96) over
+- Press feedback: Life pressed scale is .98 (icon buttons .96) over
   ~120-150ms ease-out; disabled never scales. One value per component type
   site-wide — the same detail done two ways is a finding, a consistent
   project value is a preference, not a defect.

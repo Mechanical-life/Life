@@ -1,6 +1,6 @@
 # Editorial layout hierarchy and whitespace rhythm
 
-Use when a Life-Agent screen feels flat, evenly weighted, or like a uniform card grid, and when pacing sections on settings, home, store or detail pages. Skip for token values (`design_tokens_typography`), navigation structure (`app_web_information_architecture`), and component states (`modern_ui_design`).
+Use when a Life screen feels flat, evenly weighted, or like a uniform card grid, and when pacing sections on settings, home, store or detail pages. Skip for token values (`design_tokens_typography`), navigation structure (`app_web_information_architecture`), and component states (`modern_ui_design`).
 
 ## One focal point, then a reading order
 

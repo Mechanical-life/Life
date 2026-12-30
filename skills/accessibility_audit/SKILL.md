@@ -1,8 +1,8 @@
-# Audit accessibility (WCAG 2.2 AA) on Life-Agent surfaces
+# Audit accessibility (WCAG 2.2 AA) on Life surfaces
 
 Use with `modern_ui_design` (visual system) and `release_qa_screenshot`
 (screenshot gate). This skill owns what a screenshot cannot prove: keyboard
-path, focus, names, announcements, zoom/reflow. Applies to Life-Agent web,
+path, focus, names, announcements, zoom/reflow. Applies to Life web,
 Life WebView, Life Browser chrome/pages we ship, Cloud Space, game menus.
 
 ## Two walks, every audit
@@ -23,7 +23,7 @@ Never report "accessible" from an automated scan alone.
 
 - Native element first: `<button>` acts, `<a href>` navigates (must survive
   Ctrl/middle-click), `<label>` labels. A clickable `<div>`/`<span>` row, tab,
-  chip or icon tile is a defect even if it looks right — Life-Agent mockups and
+  chip or icon tile is a defect even if it looks right — Life mockups and
   panels must not ship div-buttons.
 - Add ARIA only where no native element expresses the pattern (custom picker
   sheet, segmented control, drawer). Then implement the full APG key map:
@@ -67,7 +67,7 @@ Never report "accessible" from an automated scan alone.
 
 ## Size, zoom, motion, contrast floors
 
-- Touch targets: Life-Agent floor is 48dp (stricter than WCAG 2.5.8's 24px AA
+- Touch targets: Life floor is 48dp (stricter than WCAG 2.5.8's 24px AA
   minimum — keep ours). Extend small glyphs with padding/pseudo-element;
   extended hit areas must not overlap neighbours.
 - Reflow: usable at 320 CSS px and 200% text resize with no horizontal scroll

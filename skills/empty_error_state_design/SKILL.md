@@ -1,6 +1,6 @@
 # Empty and error state design without filler
 
-Use when designing what a Life-Agent surface looks like with no content or with a failure: first run, cleared lists, filtered-empty search, offline and load errors. Skip for fetching, retry, pagination and stale-data logic (`data_list_state_resilience`) and error wording rules (`product_copy_voice`).
+Use when designing what a Life surface looks like with no content or with a failure: first run, cleared lists, filtered-empty search, offline and load errors. Skip for fetching, retry, pagination and stale-data logic (`data_list_state_resilience`) and error wording rules (`product_copy_voice`).
 
 ## Name which nothing it is
 

@@ -1,4 +1,4 @@
-# Contributing to Life-Agent
+# Contributing to Life
 
 Thanks for helping. This project is opened in audited batches, so the
 rules below are strict about secrets and scope.
